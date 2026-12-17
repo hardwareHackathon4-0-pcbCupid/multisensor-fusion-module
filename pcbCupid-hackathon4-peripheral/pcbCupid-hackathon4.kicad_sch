@@ -2161,6 +2161,16 @@
 		)
 		(uuid "81592363-320e-44bc-b9a8-57dee29d2a31")
 	)
+	(label "laser_diode_power"
+		(at 44.45 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89103f04-58b7-4ad4-9f69-1b508c517f0b")
+	)
 	(label "IR_out"
 		(at 44.45 97.79 0)
 		(effects
@@ -2191,7 +2201,7 @@
 		)
 		(uuid "a621d8fd-3d57-4dc9-8c54-b455bfc6b3c8")
 	)
-	(label "laser_diode_power"
+	(label "Vmic"
 		(at 44.45 87.63 0)
 		(effects
 			(font
@@ -2199,17 +2209,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c255249f-9f8f-4479-b4b3-a267980c86de")
-	)
-	(label "Vmic"
-		(at 44.45 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c9e2bcaf-fea6-4320-bbbe-d02eb0f996f4")
+		(uuid "a94300b1-3dc3-48a1-a040-bf751e2ca6e3")
 	)
 	(label "Vmic"
 		(at 137.16 39.37 0)
