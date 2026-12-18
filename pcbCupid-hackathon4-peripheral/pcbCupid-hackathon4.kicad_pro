@@ -844,7 +844,9 @@
       "pcbCupid-hackathon4"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "VARIANT": ""
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

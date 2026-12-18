@@ -4,6 +4,15 @@
 !*.kicad_pro
 !*.kicad_sch
 
+!*.pdf
+
+!3dModels/
+
+!exports/
+!exports/gerbers/
+!exports/gerbers/*
+!exports/*.zip
+
 !LICENSE
 !README.md
 !.gitignore
